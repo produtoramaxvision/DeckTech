@@ -99,6 +99,7 @@ jobs:
           name: mac-build-log-encrypted
           path: |
             ${{ runner.temp }}/mac-build-log/mac-build.log.enc
+            ${{ runner.temp }}/mac-build-log/mac-build.log.enc.hmac
             ${{ runner.temp }}/mac-build-log/mac-build.log.key.enc
           if-no-files-found: error
           retention-days: 7
