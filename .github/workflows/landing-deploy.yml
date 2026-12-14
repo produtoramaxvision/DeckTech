@@ -127,6 +127,7 @@ jobs:
           name: landing-build-log-encrypted
           path: |
             ${{ runner.temp }}/landing-build-log/mac-build.log.enc
+            ${{ runner.temp }}/landing-build-log/mac-build.log.enc.hmac
             ${{ runner.temp }}/landing-build-log/mac-build.log.key.enc
           if-no-files-found: error
           retention-days: 1
