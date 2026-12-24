@@ -1,0 +1,100 @@
+name: linux-tests
+
+# Full Linux test suite for a release gate commit of the private source repository, sharded across
+# eight runners. Manual only. The run-name carries the commit so operators can bind the matrix to
+# the gate commit (each job's head_sha is this public repository's commit, not the source's).
+run-name: linux-tests ${{ inputs.commit }}
+
+on:
+  workflow_dispatch:
+    inputs:
+      commit:
+        description: Full 40-character commit SHA of the private source repository to test
+        type: string
+        required: true
+
+permissions: {}
+
+jobs:
+  linux-tests:
+    name: Linux tests (shard ${{ matrix.shard }})
+    runs-on: ubuntu-24.04
+    environment: mac-build
+    timeout-minutes: 60
+    permissions:
+      contents: read
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        shard: [1, 2, 3, 4, 5, 6, 7, 8]
+    steps:
+      - name: Record job start epoch
+        shell: bash
+        run: echo "PUBLIC_RUN_JOB_START_EPOCH=$(date +%s)" >> "$GITHUB_ENV"
+      - name: Validate the commit input
+        shell: bash
+        env:
+          COMMIT: ${{ inputs.commit }}
+        run: |
+          if [[ ! "$COMMIT" =~ ^[0-9a-f]{40}$ ]]; then
+            echo "::error::commit must be a full 40-character lowercase hexadecimal SHA"
+            exit 1
+          fi
+      - name: Validate the app repository secret
+        shell: bash
+        env:
+          APP_REPO: ${{ secrets.DECKTECH_APP_REPOSITORY }}
+        run: |
+          if [[ ! "$APP_REPO" =~ ^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$ ]]; then
+            echo "::error::DECKTECH_APP_REPOSITORY secret must be configured in owner/name form"
+            exit 1
+          fi
+      - name: Check out the private source at the exact commit
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: ${{ secrets.DECKTECH_APP_REPOSITORY }}
+          ref: ${{ inputs.commit }}
+          ssh-key: ${{ secrets.DECKTECH_APP_DEPLOY_KEY }}
+          persist-credentials: false
+          show-progress: false
+          path: app
+      - name: Assert the checked-out commit is the requested one
+        shell: bash
+        env:
+          COMMIT: ${{ inputs.commit }}
+        run: |
+          actual="$(git -C app rev-parse HEAD)"
+          if [[ "$actual" != "$COMMIT" ]]; then
+            echo "::error::checked-out HEAD does not equal the requested commit"
+            exit 1
+          fi
+      - uses: pnpm/action-setup@ea17c68df8912ef543352723c149a84f56e3d413 # v6.1.0
+        with:
+          package_json_file: app/package.json
+      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
+        with:
+          node-version: 22
+          package-manager-cache: false
+      - name: Run Linux test shard
+        shell: bash
+        working-directory: app
+        env:
+          EXPECTED_COMMIT: ${{ inputs.commit }}
+          LINUX_TESTS_LOG_DIR: ${{ runner.temp }}/linux-tests-log-${{ matrix.shard }}
+          LINUX_TESTS_SHARD: ${{ matrix.shard }}
+          LINUX_TESTS_SHARD_TOTAL: "8"
+          PUBLIC_RUN_JOB_START_EPOCH: ${{ env.PUBLIC_RUN_JOB_START_EPOCH }}
+        run: bash tools/ci/linux-public-tests.sh
+      - name: Upload encrypted test log
+        if: always()
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        with:
+          name: linux-tests-log-${{ matrix.shard }}
+          path: |
+            ${{ runner.temp }}/linux-tests-log-${{ matrix.shard }}/linux-tests.log.enc
+            ${{ runner.temp }}/linux-tests-log-${{ matrix.shard }}/linux-tests.log.enc.hmac
+            ${{ runner.temp }}/linux-tests-log-${{ matrix.shard }}/linux-tests.log.key.enc
+          if-no-files-found: error
+          retention-days: 7
+          compression-level: 0
