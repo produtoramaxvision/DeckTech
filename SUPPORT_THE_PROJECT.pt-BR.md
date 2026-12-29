@@ -11,7 +11,7 @@ documentação e distribuição. Você não precisa pagar para usar os recursos 
 ### Contribuição voluntária
 
 Faça uma contribuição voluntária pontual em [Apoie o DeckTech](https://decktech.com.br/apoie).
-Você escolhe o valor e paga com cartão ou Pix pela Stripe. Não use dados de
+Você escolhe o valor e paga com cartão pela Stripe ou, se estiver no Brasil, com Pix. Não use dados de
 pagamento publicados por outras pessoas em Issues ou Discussions, nem publique
 comprovantes ou dados pessoais.
 

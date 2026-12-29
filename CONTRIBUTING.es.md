@@ -6,6 +6,6 @@ DeckTech es software propietario y su código fuente no es público. Este reposi
 
 Responsable y licenciante: Produtora MaxVision, São Paulo/Brasil. Contacto: [contato@decktech.com.br](mailto:contato@decktech.com.br).
 
-Puedes ayudar con informes de errores reproducibles, ideas y soporte a la comunidad. Usa los [Issues](https://github.com/produtoramaxvision/DeckTech/issues) para los errores, las [Discussions](https://github.com/produtoramaxvision/DeckTech/discussions) para ideas y preguntas, y el canal privado de [SECURITY.md](SECURITY.md) para las vulnerabilidades.
+Puedes ayudar con informes de errores reproducibles, ideas y soporte a la comunidad. Usa los [Issues](https://github.com/produtoramaxvision/DeckTech/issues) para los errores, las [Discussions](https://github.com/produtoramaxvision/DeckTech/discussions) para ideas y preguntas, y el canal privado de [SECURITY.es.md](SECURITY.es.md) para las vulnerabilidades.
 
 Al enviar una sugerencia, autorizas a Produtora MaxVision a evaluarla y usarla en el producto, sin obligación de implementarla ni de ofrecer compensación. No envíes material confidencial ni material de terceros que no tengas derecho a compartir.

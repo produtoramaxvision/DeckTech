@@ -201,5 +201,5 @@ jobs:
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           workingDirectory: landing-site/docs
           packageManager: npm
-          wranglerVersion: "4.142.0"
+          wranglerVersion: "4.177.0"
           command: deploy

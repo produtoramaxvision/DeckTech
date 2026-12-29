@@ -24,6 +24,9 @@ jobs:
     permissions:
       contents: read
     steps:
+      - name: Record job start epoch
+        shell: bash
+        run: echo "PUBLIC_RUN_JOB_START_EPOCH=$(date +%s)" >> "$GITHUB_ENV"
       - name: Validate the commit input
         shell: bash
         env:
@@ -80,6 +83,7 @@ jobs:
         env:
           EXPECTED_COMMIT: ${{ inputs.commit }}
           MAC_BUILD_LOG_DIR: ${{ runner.temp }}/mac-build-log
+          PUBLIC_RUN_JOB_START_EPOCH: ${{ env.PUBLIC_RUN_JOB_START_EPOCH }}
         run: bash tools/ci/mac-public-build.sh
       - name: Upload macOS tester package
         uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1

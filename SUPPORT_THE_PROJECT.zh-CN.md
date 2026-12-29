@@ -10,7 +10,7 @@ DeckTech 让你通过手机在本地网络中控制电脑上的应用。支持�
 ### 自愿捐助
 
 通过[支持 DeckTech](https://decktech.com.br/apoie)进行一次性自愿捐助。
-你可以自行选择金额，并通过 Stripe 使用银行卡或 Pix 付款。不要使用其他人在
+你可以自行选择金额，并通过 Stripe 使用银行卡付款；如果你在巴西，也可以使用 Pix 付款。不要使用其他人在
 Issues 或 Discussions 中发布的付款信息，也不要公开付款凭证或个人数据。
 
 自愿捐助不是购买 DeckTech PRO，也不是服务合同。捐助不会授予许可证、
