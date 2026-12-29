@@ -11,13 +11,15 @@
 <p align="center"><strong>English</strong> | <a href="README.pt-BR.md">Português (Brasil)</a> | <a href="README.es.md">Español</a> | <a href="README.ru.md">Русский</a> | <a href="README.zh-CN.md">简体中文</a></p>
 
 DeckTech turns a Mac or Windows PC into the host for a remote app dock. It provides 40 buttons across 5 pages (8 buttons per page) to launch and switch apps on your computer. The application starts a local Node.js server and provides its interface to devices on the same network through the Android APK, an iPhone PWA, or a browser.
-With DeckTech PRO, your phone also controls your home through Home Assistant and Philips Hue (Beta).
+With DeckTech PRO, your phone also controls your home through Home Assistant and Philips Hue, sends the phone camera as an NDI® video source to OBS and other programs on your LAN from a Windows computer with the free NDI® Runtime installed (video only, no audio; use the Android app; not available on Mac or iPhone), and switches vMix inputs to preview from deck keys after you connect vMix on the PRO page. NDI® is a registered trademark of Vizrt NDI AB. [ndi.video](https://ndi.video/)
 
-This guide covers DeckTech v0.1.1. The [DeckTech Manual](MANUAL.md) explains the panel, OBS, PRO and every gesture and action.
+This guide covers DeckTech v0.1.2. The [DeckTech Manual](MANUAL.md) explains the panel, OBS, PRO and every gesture and action.
 
 This public repository contains only documentation, community support, and official releases. DeckTech is proprietary software and its source code is not published.
 
 Responsible party and licensor: Produtora MaxVision, São Paulo/Brasil.
+
+> **Interface languages.** The phone deck (browser PWA and the Android app's WebView) uses Portuguese (Brazil) when the device language starts with `pt`, Spanish when it starts with `es`, and English otherwise. On Windows, the host UI follows your display language (Portuguese, English, or Spanish) and has no in-app language picker. On macOS, the host has a language picker (Português/English/Español). This guide uses the English names of buttons and menus.
 
 ## Downloads
 
@@ -44,27 +46,27 @@ Help me install and set up DeckTech. Respond in my language and ask before each 
 
 1. Download and run `DeckTech-Setup.exe`.
 2. The current installer is unsigned. If Microsoft Defender SmartScreen appears, confirm that the file came from this repository and that its SHA-256 matches; select **More info** and **Run anyway** only if you accept the risk.
-3. On first launch, DeckTech shows the license agreement (EULA): tick the agreement checkbox to enable **Accept and start**, or choose **Decline and quit** to close the app. Declining is not remembered: the agreement is shown again on the next launch, and the app stays installed until you remove it in **Settings > Apps**. The button labels are in Portuguese (**Aceitar e começar** / **Recusar e sair**) when your system language is Portuguese.
-4. DeckTech requires Windows 10 or 11 (64-bit, x64, build 10240 or later); the installer refuses earlier versions and 32-bit Windows. The host UI on Windows is in Portuguese only in this release: its **Conectar** (Connect) tab shows the local address and the six-digit access code (Código de acesso) — an address only shows up here if the computer is on a local network (Wi-Fi or Ethernet), not just a VPN.
+3. On first launch, DeckTech shows the license agreement (EULA): tick the agreement checkbox to enable **Accept and start**, or choose **Decline and quit** to close the app. Declining is not remembered: the agreement is shown again on the next launch, and the app stays installed until you remove it in **Settings > Apps**.
+4. DeckTech requires Windows 10 or 11 (64-bit, x64, build 10240 or later); the installer refuses earlier versions and 32-bit Windows. The host UI on Windows follows your display language (Portuguese, English, or Spanish): its **Connect** tab shows the local address and the six-digit access code — an address only shows up here if the computer is on a local network (Wi-Fi or Ethernet), not just a VPN.
 
 ### macOS
 
 1. Download `DeckTech-macOS.dmg`, open it, and drag DeckTech to **Applications**.
 2. The app is ad-hoc signed and not notarized. Control-click **DeckTech**, choose **Open**, and confirm. If Gatekeeper blocks it, try once and use **System Settings > Privacy & Security > Security > Open Anyway**.
 3. On first launch, accept the license agreement (EULA) shown before the main window.
-4. Open the **Connect** tab to see the local address and six-digit access code. Unlike Windows, the macOS app has a language picker (Português/English) in that same tab, and its labels follow whichever language you choose there.
+4. Open the **Connect** tab to see the local address and six-digit access code. Unlike Windows, the macOS app has a language picker (Português/English/Español) in that same tab, and its labels follow whichever language you choose there.
 
 ### Android
 
 1. Download `decktech.apk` from this repository and allow installation from the browser when Android asks.
 2. On first launch, accept the license agreement (EULA) shown in the app.
-3. On a Windows or macOS host, open **Connect > Android app** (on Windows: **Conectar > App Android**) and scan the QR code with the phone camera. The APK then trusts only that computer's HTTPS certificate. The computer and phone must be on the same local network (LAN) or the same Tailscale; a pairing link pointing anywhere else is rejected for security (see [Troubleshooting in SUPPORT.md](SUPPORT.md#troubleshooting)).
-4. When the app finds the computer through automatic discovery, it shows a 16-character security code (`XXXX-XXXX-XXXX-XXXX`). Confirm only if it matches, character for character, the **Security code** (on Windows: **Código de segurança**) on the host's **Connect** tab.
+3. On a Windows or macOS host, open **Connect > Android app** and scan the QR code with the phone camera. The APK then trusts only that computer's HTTPS certificate. The computer and phone must be on the same local network (LAN) or the same Tailscale; a pairing link pointing anywhere else is rejected for security (see [Troubleshooting in SUPPORT.md](SUPPORT.md#troubleshooting)).
+4. When the app finds the computer through automatic discovery, it shows a 16-character security code (`XXXX-XXXX-XXXX-XXXX`). Confirm only if it matches, character for character, the **Security code** on the host's **Connect** tab.
 5. Enter the six-digit access code. If the computer's certificate changes, the app asks you to confirm again. If you open the pairing link outside the app (through the camera, a browser, or another app), DeckTech asks for an extra confirmation before connecting (the one exception is a link identical to the connection the app already has saved) — only confirm if you are the one who just opened or scanned the link.
 
 ### iPhone, iPad, and browsers
 
-1. On the host, open **Connect > Browser** (on Windows: **Conectar > Navegador**).
+1. On the host, open **Connect > Browser**.
 2. Scan or enter the local HTTP URL in Safari or another browser.
 3. Enter the six-digit access code. In Safari, use **Share > Add to Home Screen** to install the PWA.
 

@@ -2,7 +2,9 @@
 
 # Manual do DeckTech
 
-Este manual corresponde ao DeckTech v0.1.1. Ele explica o que o DeckTech faz, como instalar e conectar o celular e o que cada toque, cada tecla e cada atalho faz. Se algo no seu aparelho for diferente do que está escrito aqui, fale com o [suporte](SUPPORT.pt-BR.md).
+Este manual corresponde ao DeckTech v0.1.2. Ele explica o que o DeckTech faz, como instalar e conectar o celular e o que cada toque, cada tecla e cada atalho faz. Se algo no seu aparelho for diferente do que está escrito aqui, fale com o [suporte](SUPPORT.pt-BR.md).
+
+No Windows, a janela do anfitrião segue o idioma de exibição do sistema (português, inglês ou espanhol); o painel do celular segue o idioma do celular.
 
 ## O que é o DeckTech
 
@@ -23,7 +25,7 @@ O DeckTech deixa o seu celular comandar os apps do computador. Ele roda no compu
 
 ## Instalar
 
-Atualizando da v0.1.0: o contrato de licença (EULA 1.1) precisa ser aceito de novo no computador e no app Android. Até o aceite no computador, o servidor não inicia e o celular não se conecta.
+Atualizando da v0.1.0 ou da v0.1.1: o contrato de licença (EULA 1.1) precisa ser aceito de novo no computador e no app Android. Até o aceite no computador, o servidor não inicia e o celular não se conecta.
 
 Os passos completos, os links de download e a conferência de checksums estão no [README](README.pt-BR.md#instalação-e-primeira-execução). Em resumo:
 
@@ -34,13 +36,13 @@ Os passos completos, os links de download e a conferência de checksums estão n
 3. Na primeira abertura, marque a caixa do contrato de licença e escolha **Aceitar e começar**. **Recusar e sair** fecha o app, e o contrato aparece de novo na próxima abertura.
 4. Abra a aba **Conectar**: ela mostra o endereço local e o código de acesso de seis dígitos.
 
-A janela do DeckTech no Windows está em português. O painel do celular segue o idioma do aparelho.
+No Windows, a janela do DeckTech segue o idioma de exibição do sistema (português, inglês ou espanhol). O painel do celular segue o idioma do aparelho.
 
 ### macOS
 
 1. Baixe `DeckTech-macOS.dmg`, abra a imagem e arraste o DeckTech para **Aplicativos**.
 2. O app não é notarizado. Abra com o botão direito em **DeckTech** e **Abrir**. Se o Gatekeeper bloquear, use **Ajustes do Sistema > Privacidade e Segurança > Segurança > Abrir Mesmo Assim**.
-3. Aceite o contrato de licença e abra a aba **Conectar**. No macOS, essa aba tem um seletor de idioma (Português/English).
+3. Aceite o contrato de licença e abra a aba **Conectar**. No macOS, essa aba tem um seletor de idioma (Português/English/Español).
 
 ### Android
 
@@ -71,17 +73,17 @@ Se o código não for aceito, o painel diz o motivo: **Código inválido** (meno
 
 Com o celular deitado, o cartão de entrada tem duas colunas: os passos à esquerda e, à direita, o campo do código e o botão **Conectar**. Com o teclado aberto, o cartão se reduz ao campo e ao botão lado a lado, com a mensagem de erro embaixo. No app Android, a tela do código de acesso fica sempre em retrato; depois de conectar, o app volta a seguir a rotação do aparelho.
 
-O painel usa o idioma do navegador ou do aparelho: português quando o idioma começa com pt, inglês nos demais casos.
+O painel usa o idioma do navegador ou do aparelho: português quando o idioma começa com pt, espanhol quando começa com es, inglês nos demais casos.
 
 ## O painel
 
 O painel mostra as teclas em 5 páginas de 8. Cada tecla tem o ícone e o nome do app, do site, da cena ou do item. Uma tecla de app que está aberta no computador mostra o texto **aberto**.
 
-- **Abrir.** Toque na tecla. O app abre ou vem para a frente; o site abre no computador. Se o sistema não deixar trazer a janela para a frente, o DeckTech abre uma nova janela do app e avisa: **Não consegui focar "{name}" — abri uma nova instância**.
+- **Abrir.** Toque na tecla. O app abre ou vem para a frente; o site abre no computador. Se o sistema não deixar trazer a janela para a frente, o DeckTech avisa. Num computador Mac, ele também abre uma nova janela do app: **Não consegui focar "{name}" — abri uma nova instância**.
 - **Mudar de página.** Deslize para o lado sobre as teclas. Um deslize rápido troca de página; arrastando devagar, a página muda quando você passa de cerca de um quinto da largura.
-- **Ir para Apps abertos.** Deslize para cima, role o mouse para baixo ou toque no ponto de baixo da barra de dois pontos na lateral direita. Para voltar às teclas, deslize para baixo, role para cima ou toque no ponto de cima.
+- **Ir para Apps abertos.** Deslize para cima, role o mouse para baixo ou toque no botão de baixo da barra de dois botões na lateral direita. Para voltar às teclas, deslize para baixo, role para cima ou toque no botão de cima.
 - **Adicionar.** As teclas de app, de site e de item PRO são adicionadas pela janela do DeckTech no computador (veja abaixo). Pelo celular, só se fixa uma cena do OBS, com a estrela da gaveta.
-- **Remover.** No celular, segure uma tecla de app, de site ou PRO comum por cerca de meio segundo. Aparece **Remover dos favoritos?** (para um site, **Remover website dos favoritos?**), com **Cancelar** e **Remover**. O app continua instalado no computador. Numa tecla de cena do OBS ou numa tecla que pede confirmação, segurar pode fazer outra coisa: veja **Teclas de cena** e o guia de gestos.
+- **Remover.** No celular, segure uma tecla de app, de site ou PRO comum por cerca de 0,55 segundo — **Remover dos fixados?** para um app ou tecla PRO comum, **Remover site dos fixados?** para um site — cada uma com **Cancelar** e **Remover**. O app continua instalado no computador. Numa tecla de cena do OBS ou numa tecla que pede confirmação, segurar pode fazer outra coisa: veja **Teclas de cena** e o guia de gestos.
 - **Reorganizar.** Só pela janela do computador.
 
 ### Adicionar, remover e reorganizar pela janela do computador
@@ -99,14 +101,22 @@ Com as 40 posições ocupadas não dá para adicionar outra tecla. Ao fixar uma 
 
 ## Apps abertos
 
-Deslize para cima no painel para ver a tela **Apps abertos**. Cada cartão é uma janela aberta no computador. Ele mostra o ícone, o título da janela, o nome do app, o monitor (por exemplo, **Monitor 1**) e o estado: **em foco**, **segundo plano** ou **minimizada**. Quando nada está aberto, a tela diz **Nada aberto ainda — abra um app no computador para ele aparecer aqui**.
+Deslize para cima no painel para ver a tela **Apps abertos**. Quando nada está aberto, a tela diz **Nada aberto ainda — abra um app no computador para ele aparecer aqui**.
+
+**Computador Windows:** cada cartão é uma janela aberta. Ele mostra o ícone, o título da janela, o nome do app, o monitor (por exemplo, **Monitor 1**) e o estado: **em foco**, **segundo plano** ou **minimizada**.
+
+Somente no Windows:
 
 - Toque no cartão para trazer a janela para a frente. Toque de novo, com a janela em foco, para minimizar.
+- Um programa aberto como administrador só deixa o DeckTech trazer a janela para a frente quando ela não está minimizada. Minimizar, restaurar e fechar essa janela, só no computador: é uma proteção do Windows, e o painel avisa.
 - Dois toques rápidos, um logo depois do outro, abrem uma nova janela do app.
-- Segure o cartão por cerca de meio segundo para fechar a janela. O painel pergunta **Fechar janela?** e avisa que alterações não salvas podem ser perdidas. Só fecha depois de **Fechar janela**.
-- Arraste a fileira de cartões para o lado para ver os que não cabem na tela.
+- Segure o cartão por meio segundo (0,5 s) para fechar a janela. O painel pergunta **Fechar janela?** e avisa que alterações não salvas podem ser perdidas. Só fecha depois de **Fechar janela**.
+
+Arraste a fileira de cartões para o lado para ver os que não cabem na tela.
 
 O primeiro toque age depois de uma fração de segundo, para o DeckTech saber se vem um segundo toque.
+
+**Computador Mac:** cada cartão é um app em execução (não cada janela). O cartão mostra o ícone, o nome do app, o monitor (por exemplo, **Monitor 1**) e o estado (**em foco** ou **segundo plano**). Toque no cartão traz o app à frente — o mesmo que tocar na tecla do app no painel. Com o app já em foco, outro toque não minimiza. Minimizar, fechar e abrir outra janela pelo celular só no **Windows**.
 
 Na mesma tela fica o cartão **OBS**, que mostra o estado do OBS e abre a gaveta do OBS.
 
@@ -144,7 +154,7 @@ Uma cena fixada vira uma tecla no painel, com uma faixa que mostra o estado da c
 - A tecla de uma cena que não é a que está no ar fica travada durante uma transmissão ao vivo e também enquanto o painel ainda não sabe se há transmissão. Um toque só explica como trocar; para trocar, segure a tecla (Shift+Enter no teclado).
 - Depois de trocar por uma tecla travada, se havia outra cena no programa, uma mensagem oferece **Desfazer**, também com Ctrl+Z ou Cmd+Z. O Desfazer devolve a cena anterior ao ar, a menos que o programa já tenha mudado. Enquanto o **Desfazer** está na tela, outra mensagem espera ele sair; um aviso de erro aparece na hora, no lugar dele.
 - Se o OBS está desligado, um toque diz **OBS offline**. Se o OBS não tem mais a cena, diz **A cena "nome" não existe mais no OBS**.
-- Para tirar a tecla do painel, toque de novo na estrela da cena, na gaveta do OBS. Fora de uma transmissão ao vivo, segurar a tecla abre **Remover dos favoritos?**. Durante uma transmissão, ou enquanto o painel não sabe se há uma, segurar nunca remove: na tecla travada, troca de cena.
+- Para tirar a tecla do painel, toque de novo na estrela da cena, na gaveta do OBS. Fora de uma transmissão ao vivo, segurar a tecla abre **Remover dos fixados?**. Durante uma transmissão, ou enquanto o painel não sabe se há uma, segurar nunca remove: na tecla travada, troca de cena.
 
 ## DeckTech PRO
 
@@ -152,7 +162,7 @@ O DeckTech PRO acrescenta o controle de casa inteligente e outras integrações.
 
 ### Comprar
 
-A compra é feita na [seção de preços do site](https://decktech.com.br/#preco), com cartão ou Pix, pelo checkout da Stripe. Os dois planos incluem todos os recursos do PRO; o que muda é o número de aparelhos: 1 computador mais 1 aparelho, ou 1 computador mais 3 aparelhos. Para mais aparelhos, escreva para [contato@decktech.com.br](mailto:contato@decktech.com.br). Os [Termos do DeckTech PRO](https://decktech.com.br/termos-pro) valem para a compra.
+A compra é feita na [seção de preços do site](https://decktech.com.br/#preco), com cartão ou, para quem paga no Brasil, Pix, pelo checkout da Stripe. Os dois planos incluem todos os recursos do PRO; o que muda é o número de aparelhos: 1 computador mais 1 aparelho, ou 1 computador mais 3 aparelhos. Para mais aparelhos, escreva para [contato@decktech.com.br](mailto:contato@decktech.com.br). Os [Termos do DeckTech PRO](https://decktech.com.br/termos-pro) valem para a compra.
 
 ### Ativar
 
@@ -176,7 +186,7 @@ Você pode desistir da compra em até 7 dias depois de receber a licença, mesmo
 
 ## Integrações do PRO
 
-Todas ficam na aba **PRO** da janela do computador. Para pôr uma tecla no painel, clique no **+** de uma posição vazia em **Slots**, abra a aba **PRO** do seletor, escolha a origem (**Home Assistant**, **Philips Hue** ou **Atalhos da Apple**), filtre pelo nome, escolha o item, defina a **Ação ao tocar:**, dê o **Nome do botão no deck** e clique em **Adicionar**. O PRO precisa estar ativo.
+Todas ficam na aba **PRO** da janela do computador. Para pôr uma tecla no painel, clique no **+** de uma posição vazia em **Slots**, abra a aba **PRO** do seletor e escolha a origem. Em **Home Assistant**, **Philips Hue** e **Atalhos da Apple**, filtre pelo nome, escolha o item, defina a **Ação ao tocar:**, dê o **Nome do botão no painel** e clique em **Adicionar**. Em **vMix**, escolha a **Entrada** e o **Nome do botão no painel**, sem **Ação ao tocar:**, e clique em **Adicionar**. O PRO precisa estar ativo. Para a câmera do celular, use o seletor na aba **PRO** (origem **Câmera para NDI®**) ou o botão **Adicionar ao painel do celular** na página **Câmera do celular** do cartão **NDI®** ([ndi.video](https://ndi.video/)). NDI® é uma marca registrada da Vizrt NDI AB.
 
 ### Home Assistant
 
@@ -201,20 +211,21 @@ O estado do item aparece na tecla (por exemplo, **Ligado**, **Desligado**, **Abe
 | `cover` | Persiana | Alternar | Cobertura motorizada: persiana, porta ou portão. Pede para segurar |
 | `lock` | Fechadura | Trancar, Destrancar | Nunca alterna. Pede para segurar |
 | `media_player` | Mídia | Alternar | Reproduz ou pausa |
+| `climate` | Climatização | Abrir folha de climatização | O toque não liga nem desliga: abre a folha de setpoint. Ligar e desligar são modos HVAC na folha. |
 
 Fechaduras e coberturas motorizadas exigem segurar a tecla para confirmar (veja o guia de gestos). As ações do Home Assistant para fechaduras e coberturas não podem ser acionadas pelo acesso remoto das ações expostas.
 
-A validação em um Home Assistant OS e Mosquitto reais ainda está pendente.
+A integração com Home Assistant e Mosquitto ainda não foi validada em hardware real.
 
 ### Aparecer no Home Assistant
 
-O cartão **Aparecer no Home Assistant** mostra no Home Assistant, como botões e interruptores, as ações que você escolher: ações do computador, gravação, transmissão e cenas do OBS Studio. Ele usa um servidor MQTT que você já tem, como o Mosquitto: informe o endereço e as credenciais desse servidor. Nada é exposto por padrão. A validação em um Home Assistant OS e Mosquitto reais ainda está pendente.
+O cartão **Aparecer no Home Assistant** mostra no Home Assistant, como botões e interruptores, as ações que você escolher: ações do computador, gravação, transmissão e cenas do OBS Studio. Ele usa um servidor MQTT que você já tem, como o Mosquitto: informe o endereço e as credenciais desse servidor. Nada é exposto por padrão. A integração com Home Assistant e Mosquitto ainda não foi validada em hardware real.
 
 ### Ações expostas e códigos de acesso
 
 O cartão **Ações expostas e códigos de acesso** controla quais ações do painel outros aparelhos e programas da sua rede local podem acionar. Você escolhe até 100 ações com **Adicionar ação** e cria um código de acesso para cada sistema com **Criar código**. O código aparece uma única vez: copie na hora. Esses códigos são diferentes do código de acesso de seis dígitos do pareamento. Ações acionadas por outro aparelho ainda não foram testadas em aparelhos reais.
 
-### Philips Hue (Beta)
+### Philips Hue
 
 Controle luzes, cômodos e cenas direto por uma ponte Hue na rede local. Em **PRO**, clique em **Procurar ponte Hue na rede** (ou digite o endereço), aperte o botão redondo da ponte quando o DeckTech pedir e use **Testar agora**, na seção **Testar conexão**. A validação em uma ponte física ainda está pendente.
 
@@ -222,13 +233,93 @@ Controle luzes, cômodos e cenas direto por uma ponte Hue na rede local. Em **PR
 
 Um botão executa um atalho pelo nome. No Mac, o atalho roda direto no computador (**Neste computador**). No iPhone, o botão abre o atalho no próprio iPhone em que foi tocado (**No iPhone**), e o atalho precisa existir lá com exatamente o mesmo nome. O Windows não executa Atalhos da Apple. A validação em um Mac e um iPhone reais ainda está pendente.
 
+### vMix
+
+Com o vMix aberto no Windows, o DeckTech lê as entradas e deixa você criar teclas que mudam a pré-visualização do vMix. É preciso o DeckTech PRO ativo no computador.
+
+1. Na aba **PRO**, abra o cartão **vMix**.
+2. Informe o **Endereço do computador** onde o vMix está rodando (o mesmo computador ou outro na rede) e a **Porta** (por padrão 8099) e clique em **Conectar**.
+3. Quando o status mostrar **Conectado**, as entradas do vMix aparecem na lista.
+4. Para uma tecla no painel: em **Slots**, use o **+**, aba **PRO**, origem **vMix**, escolha a **Entrada**, dê o **Nome do botão no painel** e **Adicionar**. Se o vMix não estiver conectado, o seletor mostra **O vMix não está conectado.** com o botão **Conectar na página PRO**.
+
+Cada toque numa tecla de vMix coloca essa entrada na pré-visualização do vMix. O programa ao vivo do vMix não muda sozinho.
+
+Para desligar a ligação, use **Desconectar** no cartão.
+
+### Câmera do celular
+
+No **Windows**, com o DeckTech PRO ativo, o celular pareado pode enviar só vídeo (sem áudio) até o computador. O OBS e outros programas recebem a imagem como fonte NDI® na rede local.
+
+**"A câmera do celular ainda não está disponível no Mac"**. O envio de vídeo do celular para o NDI® ainda não funciona no Mac. O resto do DeckTech funciona normalmente.
+
+O que é preciso:
+
+- Computador com **Windows**, DeckTech PRO ativo e licença válida neste computador. Com um Mac, a câmera ainda não funciona.
+- Celular já pareado com esse computador, com um lugar PRO do plano enquanto a câmera está mandando imagem.
+- No computador Windows: o NDI® Runtime instalado (componente gratuito da Vizrt), para o vídeo sair do DeckTech.
+- No OBS: o [DistroAV](https://github.com/DistroAV/DistroAV), complemento gratuito que ensina o OBS a receber esse vídeo. Instale e reinicie o OBS.
+- No celular: o app Android do DeckTech (HTTPS). Não funciona no navegador do celular nem no iPhone para enviar a câmera.
+
+No computador Windows, para colocar a tecla no painel do celular:
+
+1. Em **Slots**, clique no **+**, abra a aba **PRO** do seletor, escolha a origem **Câmera para NDI®**, confirme o **Nome do botão no painel** e clique em **Adicionar**.
+2. Ou abra a aba **PRO**, o cartão **NDI®**, a página **Câmera do celular** e clique em **Adicionar ao painel do celular**.
+
+No celular, na ordem em que a tela mostra:
+
+1. Toque na tecla **Câmera para NDI®** no painel.
+2. Se quiser, escolha **Traseira** ou **Frontal** e **720p** ou **1080p**. Quando o celular tem mais de uma lente desse lado, aparecem também **Principal** e **Lente 2**.
+3. Toque em **Começar a enviar**. O Android pede permissão da câmera só depois desse toque. Você pode usar o celular em pé ou deitado e virar durante o envio: a imagem acompanha.
+4. Enquanto aparece **Aguardando autorização**, o aviso **Autorize no computador** lembra que o pedido expira em 60 segundos. Para desistir, toque em **Cancelar pedido**.
+5. Depois de autorizado, o status passa para **Enviando para o computador**. Use **Pausar** e **Retomar** para parar e continuar a mesma sessão; **Parar envio** encerra; **Voltar ao painel** fecha a tela.
+6. Durante o envio, **Ajustes** abre as opções que a câmera do seu celular oferece: em **Câmera**, o lado, a lente, o tamanho e os quadros por segundo; em **Zoom**, a aproximação e a lanterna; em **Foco**, **Luz** e **Cor**, o modo automático ou o manual. Ao trocar de câmera, a última imagem fica no computador até a nova abrir. **Voltar ao automático** desfaz os ajustes dessa lente e **Concluir** fecha as opções. O celular lembra as escolhas de cada lente; só a lanterna começa sempre apagada. Com pouca luz, o modo automático capta menos quadros por segundo: para evitar isso, abra **Luz**, escolha **Manual** e diminua o **Tempo de exposição**.
+
+No computador Windows, para aceitar o pedido:
+
+1. Na janela do DeckTech, use **Autorizar** ou **Recusar** no diálogo do pedido, ou abra a aba **PRO**, o cartão **NDI®** e a página **Câmera do celular**. Se um balão perto do relógio avisar que um celular pediu a câmera, clique nele para ir à janela.
+2. Com o vídeo chegando, a página mostra **Recebendo vídeo** e o nome da fonte NDI®. No OBS, adicione uma fonte NDI® e escolha esse nome. Se o nome não aparecer na lista, confira se o DistroAV está instalado e reinicie o OBS.
+3. Para encerrar pelo computador, use **Encerrar câmera** na página. O campo **Áudio** mostra **Não enviado**.
+
+Se algo falhar, a própria tela mostra o motivo. Exemplos:
+
+| Mensagem | O que fazer |
+|---|---|
+| **Este celular ainda não tem um lugar PRO, por isso o envio não começou.** | Libere um lugar na aba **PRO** do computador |
+| **Já há câmeras demais enviando deste computador. Pare outra e tente de novo.** | No máximo duas câmeras ao mesmo tempo neste computador |
+| **O computador recusou o pedido na janela do DeckTech.** | Toque em **Começar a enviar** de novo se quiser tentar outra vez |
+| **O computador não respondeu ao pedido. Tente de novo.** | Mantenha o DeckTech aberto no Windows e clique em **Autorizar** antes de expirar |
+| **A câmera foi negada. Permita o acesso à câmera e tente de novo.** | Permita a câmera nas configurações do Android |
+| **Não foi possível iniciar a câmera. Feche os outros apps que usam a câmera e tente de novo.** | Feche outros apps que usam a câmera |
+| **Não foi possível abrir a câmera** | Feche outros apps que usam a câmera e toque em **Começar a enviar** de novo |
+| **A câmera não aceitou este ajuste.** | Esse celular não faz esse ajuste. O valor anterior continua valendo |
+| **Esta câmera não abriu. Voltamos para a anterior.** | Feche outros apps que usam a câmera e escolha de novo. Se continuar, essa lente pode estar com defeito |
+| **O NDI Runtime não está instalado no computador** | Instale o NDI® Runtime no Windows e use **Verificar de novo** na página **Câmera do celular** |
+| **O NDI® Runtime instalado não pôde ser usado no computador** | Reinstale o NDI® Runtime pelo site oficial do NDI® e use **Verificar de novo** na página **Câmera do celular** |
+| **Runtime indisponível no computador** | Confira a página **Câmera do celular** no cartão **NDI®** do computador |
+| **Este celular ainda não está pareado com o computador** | Pareie o celular de novo com o computador |
+| **O computador parou de receber imagem. O envio foi encerrado.** | Toque em **Começar a enviar** de novo |
+| **O envio expirou. Comece de novo.** | Toque em **Começar a enviar** de novo e autorize no computador antes de expirar |
+| **Conexão com o computador perdida** | Confira a rede e se o DeckTech está aberto no computador; comece de novo |
+| **Ainda não disponível** | Feche o DeckTech no Windows e abra de novo sem `DECKTECH_FEATURE_NDI=0` no atalho ou na linha de comando |
+| **Conexão sem HTTPS** | Use o app Android do DeckTech ou uma conexão HTTPS |
+| **Use o app Android para enviar a câmera** | Instale o app Android ou use a conexão HTTPS do app |
+| **No iPhone a câmera ainda não está disponível. O painel funciona normalmente.** | Use um Android ou aguarde suporte futuro no iPhone |
+| **Este celular não está autorizado a enviar agora. Pareie de novo ou abra o DeckTech no computador.** | Pareie de novo ou abra o DeckTech no computador |
+| **Este endereço não pode pedir a câmera. Use o painel pareado com o computador.** | Abra o painel pareado com o computador (app Android ou HTTPS) |
+| **Muitas mensagens em pouco tempo. Espere um instante e tente de novo.** | Espere um instante e toque em **Começar a enviar** de novo |
+| **O envio de câmera está desativado neste computador.** | No computador Windows, reinicie o DeckTech sem `DECKTECH_FEATURE_NDI=0` e toque em **Começar a enviar** de novo |
+| **O pedido não foi aceito. Tente começar de novo no celular.** | Toque em **Começar a enviar** de novo no celular |
+| **A sessão mudou no computador. Pare o envio e comece de novo.** | Toque em **Parar envio** e depois em **Começar a enviar** |
+| **A sessão não foi encontrada no computador. Comece de novo no celular.** | Toque em **Começar a enviar** de novo no celular |
+| **Não foi possível enviar** | Toque em **Começar a enviar** de novo; se persistir, reinicie o envio |
+
 ### Alexa
 
 A conexão com a Alexa não está disponível nesta versão. O cartão **Conectar com a Alexa** mostra **Indisponível** e não oferece nada para conectar. Ela precisa do serviço online da MaxVision, da certificação da skill pela Amazon e de uma atualização futura do DeckTech; não há data prometida. A página [Usar com a Alexa](https://decktech.com.br/ajuda-alexa) descreve como a conexão vai funcionar.
 
 ## Guia de gestos e ações
 
-As tabelas abaixo reúnem tudo o que cada superfície aceita. "Cerca de meio segundo" e "quase um segundo" são tempos fixos do programa.
+As tabelas abaixo reúnem tudo o que cada superfície aceita. "Cerca de 0,55 segundo", "meio segundo (0,5 s)" e "quase um segundo" são tempos fixos do programa.
 
 ### Celular: painel
 
@@ -236,31 +327,34 @@ As tabelas abaixo reúnem tudo o que cada superfície aceita. "Cerca de meio seg
 |---|---|---|
 | Tocar numa tecla de app | Abre o app no computador ou o traz para a frente | Computador conectado |
 | Tocar numa tecla de site | Abre o site no computador | Computador conectado |
-| Segurar uma tecla de app ou de site por cerca de meio segundo | Abre **Remover dos favoritos?** (ou **Remover website dos favoritos?**) | Soltar antes, ou mover o dedo, cancela |
+| Segurar uma tecla de app ou de site por cerca de 0,55 segundo | Abre **Remover dos fixados?** (ou **Remover site dos fixados?**) | Soltar antes, ou mover o dedo, cancela |
 | Enter ou Espaço numa tecla com foco | Igual a tocar | Teclado ligado ao aparelho |
 | Deslizar para o lado sobre as teclas | Muda de página (5 páginas de 8) | Deslize rápido, ou arraste de cerca de um quinto da largura |
 | Deslizar para cima | Vai para **Apps abertos** | Nenhum diálogo aberto |
 | Deslizar para baixo, em **Apps abertos** | Volta ao painel | |
 | Rolar o mouse para baixo ou para cima | Vai para **Apps abertos** ou volta ao painel | Navegador no computador |
-| Tocar no ponto de cima ou no de baixo da barra lateral | Vai ao painel ou a **Apps abertos** | Barra de dois pontos à direita; escondida com uma janela aberta |
+| Tocar no botão de cima ou no de baixo da barra lateral | Vai ao painel ou a **Apps abertos** | Barra de dois botões à direita; escondida com uma janela aberta |
 | **Cancelar** / **Remover** (diálogo) | Fecha o diálogo ou tira a tecla do painel | O app continua no computador |
 | Digitar o sexto dígito do código de acesso | Conecta sozinho | Tela de entrada aberta |
 
 ### Celular: Apps abertos
 
+Com um computador **Mac**, toque num cartão para trazer o app à frente — o mesmo que a tecla do app no painel. Minimizar, fechar e abrir outra janela pelo celular só com um computador **Windows**; as linhas abaixo descrevem esses gestos.
+
 | Gesto ou controle | O que faz | Condição |
 |---|---|---|
-| Tocar num cartão | Traz a janela para a frente | Janela fora de foco |
-| Tocar num cartão em foco | Minimiza a janela | Janela em foco |
-| Dois toques rápidos num cartão | Abre uma nova janela do app | Um toque logo depois do outro |
-| Segurar um cartão por cerca de meio segundo | Abre **Fechar janela?** | Mover o dedo cancela |
-| **Fechar janela** (diálogo) | Fecha a janela no computador | Alterações não salvas podem ser perdidas |
+| Tocar num cartão | Traz o app à frente | Computador Mac |
+| Tocar num cartão | Traz a janela para a frente | Computador Windows; janela fora de foco |
+| Tocar num cartão em foco | Minimiza a janela | Computador Windows; janela em foco |
+| Dois toques rápidos num cartão | Abre uma nova janela do app | Computador Windows; um toque logo depois do outro |
+| Segurar um cartão por meio segundo (0,5 s) | Abre **Fechar janela?** | Computador Windows; mover o dedo cancela |
+| **Fechar janela** (diálogo) | Fecha a janela no computador | Computador Windows; alterações não salvas podem ser perdidas |
 | Arrastar a fileira para o lado | Rola a lista de cartões | Mais cartões do que cabem na tela |
-| Enter ou Espaço num cartão com foco | Igual ao toque simples | Teclado ligado ao aparelho |
-| Delete ou Backspace num cartão com foco | Abre **Fechar janela?** | Teclado ligado ao aparelho |
-| Shift+Enter num cartão com foco | Abre uma nova janela do app | Teclado ligado ao aparelho |
+| Enter ou Espaço num cartão com foco | Igual ao toque simples | Computador Windows; teclado ligado ao aparelho |
+| Delete ou Backspace num cartão com foco | Abre **Fechar janela?** | Computador Windows; teclado ligado ao aparelho |
+| Shift+Enter num cartão com foco | Abre uma nova janela do app | Computador Windows; teclado ligado ao aparelho |
 | Tocar no cartão **OBS** | Abre a gaveta do OBS | |
-| Deslizar para baixo ou tocar no ponto de cima | Volta ao painel | |
+| Deslizar para baixo ou tocar no botão de cima | Volta ao painel | |
 
 ### Celular: gaveta do OBS
 
@@ -296,7 +390,7 @@ As tabelas abaixo reúnem tudo o que cada superfície aceita. "Cerca de meio seg
 | Gesto ou controle | O que faz | Condição |
 |---|---|---|
 | Tocar numa tecla PRO comum | Executa a ação (por exemplo, ligar ou apagar uma luz) | PRO ativo e lugar para o celular |
-| Segurar uma tecla PRO comum por cerca de meio segundo | Abre o diálogo de remover | Teclas que não pedem confirmação |
+| Segurar uma tecla PRO comum por cerca de 0,55 segundo | Abre o diálogo de remover | Teclas que não pedem confirmação |
 | Tocar numa tecla que pede confirmação | Mostra **Segure para confirmar** | Fechaduras e coberturas motorizadas |
 | Segurar essa tecla por quase um segundo | O anel da tecla se completa e a ação é executada | Soltar antes, ou mover o dedo, cancela |
 | Enter ou Espaço, mantido, numa tecla com foco | Igual a segurar | Soltar antes cancela |
@@ -355,6 +449,8 @@ Clique com o botão direito no ícone do DeckTech, perto do relógio.
 | **Atualizar agora**, **Baixar e instalar**, **Adiar 1 hora**, **Verificar atualizações** | Controlam as atualizações | Aparecem conforme o estado da atualização |
 | **Sair** | Fecha o DeckTech | Só fechar a janela não encerra o servidor |
 
+Na bandeja do Windows, o sistema escolhe os rótulos conforme o idioma de exibição.
+
 ### Barra de menus do macOS
 
 | Item | O que faz | Condição |
@@ -370,10 +466,10 @@ Clique com o botão direito no ícone do DeckTech, perto do relógio.
 
 ## Teclado e acessibilidade
 
-- Toda tecla, todo cartão e todo botão do painel, inclusive os dois pontos da barra lateral, recebem foco por Tab, têm nome para leitores de tela e respondem a Enter e Espaço. O controle com o foco do teclado mostra um contorno; um toque ou um clique não mostra.
+- Toda tecla, todo cartão e todo botão do painel, inclusive os dois botões da barra lateral, recebem foco por Tab, têm nome para leitores de tela e respondem a Enter e Espaço. O controle com o foco do teclado mostra um contorno; um toque ou um clique não mostra.
 - Nas teclas que pedem confirmação, mantenha Enter ou Espaço pressionado; soltar antes cancela.
 - Numa tecla de cena travada, Shift+Enter troca de cena. Ctrl+Z ou Cmd+Z aciona o **Desfazer** da mensagem na tela, fora de um campo de texto.
-- Num cartão de **Apps abertos** com foco, Delete ou Backspace abre **Fechar janela?** e Shift+Enter abre uma nova janela do app.
+- Com um computador **Windows**, num cartão de **Apps abertos** com foco, Delete ou Backspace abre **Fechar janela?** e Shift+Enter abre uma nova janela do app.
 - Nos diálogos de confirmação, Tab e Shift+Tab ficam dentro do diálogo e Esc fecha. Tocar fora do diálogo também fecha.
 - Com a configuração "reduzir movimento" do aparelho ligada, a gaveta, os diálogos, os avisos, a tela de entrada e os indicadores de gravação e de live deixam de ser animados.
 - O painel funciona em retrato e deitado.

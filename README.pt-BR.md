@@ -11,13 +11,15 @@
 <p align="center"><a href="README.md">English</a> | <strong>Português (Brasil)</strong> | <a href="README.es.md">Español</a> | <a href="README.ru.md">Русский</a> | <a href="README.zh-CN.md">简体中文</a></p>
 
 O DeckTech transforma um Mac ou PC Windows em host de um dock remoto. Ele oferece 40 botões organizados em 5 páginas (8 botões por página) para abrir e alternar aplicativos no computador. O aplicativo inicia um servidor Node.js local e entrega a interface aos dispositivos da mesma rede por APK Android, PWA no iPhone ou navegador.
-Com o DeckTech PRO, o telefone também controla a casa pelo Home Assistant e pelo Philips Hue (Beta).
+Com o DeckTech PRO, o telefone também controla a casa pelo Home Assistant e pelo Philips Hue, envia a câmera do celular como fonte de vídeo NDI® para o OBS e outros programas na rede local a partir de um computador Windows com o NDI® Runtime gratuito instalado (só vídeo, sem áudio; use o app Android; não disponível no Mac nem no iPhone) e manda entradas do vMix para o preview pelas teclas do painel depois de conectar o vMix na página PRO. NDI® é uma marca registrada da Vizrt NDI AB. [ndi.video](https://ndi.video/)
 
-Este guia corresponde ao DeckTech v0.1.1. O [Manual do DeckTech](MANUAL.pt-BR.md) explica o painel, o OBS, o PRO e cada gesto e ação.
+Este guia corresponde ao DeckTech v0.1.2. O [Manual do DeckTech](MANUAL.pt-BR.md) explica o painel, o OBS, o PRO e cada gesto e ação.
 
 Este repositório público contém somente documentação, suporte à comunidade e releases oficiais. O código-fonte do DeckTech é proprietário e não é publicado.
 
 Responsável e licenciante: Produtora MaxVision, São Paulo/Brasil.
+
+> **Idiomas da interface.** O painel do celular (PWA no navegador e WebView do app Android) usa português (Brasil) quando o idioma do aparelho começa com `pt`, espanhol quando começa com `es`, e inglês nos demais casos. No Windows, a interface do host segue o idioma de exibição (português, inglês ou espanhol) e não tem seletor de idioma no app. No macOS, o host tem um seletor de idioma (Português/English/Español). Este guia usa os nomes em português dos botões e menus.
 
 ## Downloads
 
@@ -44,15 +46,15 @@ Help me install and set up DeckTech. Respond in my language and ask before each 
 
 1. Baixe e execute `DeckTech-Setup.exe`.
 2. O instalador atual não tem assinatura de código. Se o Microsoft Defender SmartScreen aparecer, confira se o arquivo veio deste repositório e se o SHA-256 confere; então selecione **Mais informações** e **Executar assim mesmo** somente se aceitar o risco.
-3. Na primeira abertura, o DeckTech mostra o contrato de licença (EULA): marque a caixa de confirmação para habilitar **Aceitar e começar**, ou escolha **Recusar e sair** para fechar o aplicativo. A recusa não fica guardada: o contrato aparece de novo na próxima abertura, e o app continua instalado até você removê-lo em **Configurações > Aplicativos**. Os rótulos dos botões aparecem em inglês (**Accept and start** / **Decline and quit**) quando o idioma do sistema não é o português.
-4. O DeckTech requer Windows 10 ou 11 (64 bits, x64, build 10240 ou superior); o instalador recusa versões anteriores e Windows de 32 bits. Na aba **Conectar**, o host mostra o endereço local e o código de acesso de seis dígitos — só aparece um endereço aqui se o computador estiver numa rede local (Wi-Fi ou Ethernet), não apenas numa VPN.
+3. Na primeira abertura, o DeckTech mostra o contrato de licença (EULA): marque a caixa de confirmação para habilitar **Aceitar e começar**, ou escolha **Recusar e sair** para fechar o aplicativo. A recusa não fica guardada: o contrato aparece de novo na próxima abertura, e o app continua instalado até você removê-lo em **Configurações > Aplicativos**.
+4. O DeckTech requer Windows 10 ou 11 (64 bits, x64, build 10240 ou superior); o instalador recusa versões anteriores e Windows de 32 bits. O host no Windows segue o idioma de exibição (português, inglês ou espanhol): na aba **Conectar**, ele mostra o endereço local e o código de acesso de seis dígitos — só aparece um endereço aqui se o computador estiver numa rede local (Wi-Fi ou Ethernet), não apenas numa VPN.
 
 ### macOS
 
 1. Baixe `DeckTech-macOS.dmg`, abra a imagem e arraste o DeckTech para **Aplicativos**.
 2. O aplicativo usa assinatura ad hoc e não é notarizado. Tente abrir com clique direito em **DeckTech** e **Abrir**. Se o Gatekeeper bloquear, tente abrir uma vez e use **Ajustes do Sistema > Privacidade e Segurança > Segurança > Abrir Mesmo Assim**.
 3. Na primeira abertura, aceite o contrato de licença (EULA) exibido antes da janela principal.
-4. Abra a aba **Conectar** para ver o endereço local e o código de acesso. Diferente do Windows, o app de macOS tem um seletor de idioma (Português/English) nessa mesma aba, e os rótulos seguem o idioma escolhido ali.
+4. Abra a aba **Conectar** para ver o endereço local e o código de acesso. Diferente do Windows, o app de macOS tem um seletor de idioma (Português/English/Español) nessa mesma aba, e os rótulos seguem o idioma escolhido ali.
 
 ### Android
 

@@ -12,7 +12,7 @@ usar las funciones gratuitas.
 ### Aporte voluntario
 
 Haz un aporte voluntario por única vez en [Apoya DeckTech](https://decktech.com.br/apoie).
-Tú eliges el monto y pagas con tarjeta o Pix a través de Stripe. No uses datos
+Tú eliges el monto y pagas con tarjeta a través de Stripe o, si estás en Brasil, con Pix. No uses datos
 de pago publicados por otras personas en Issues o Discussions, ni publiques
 comprobantes o datos personales.
 

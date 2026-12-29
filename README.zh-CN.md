@@ -11,15 +11,15 @@
 <p align="center"><a href="README.md">English</a> | <a href="README.pt-BR.md">Português (Brasil)</a> | <a href="README.es.md">Español</a> | <a href="README.ru.md">Русский</a> | <strong>简体中文</strong></p>
 
 DeckTech 可以把 Mac 或 Windows 电脑变成远程应用 Dock 的主机。应用会启动一个本地 Node.js 服务器，并通过 Android APK、iPhone 上的 PWA 或浏览器，向同一网络中的设备提供界面。
-使用 DeckTech PRO，手机还可以通过 Home Assistant 和 Philips Hue（Beta）控制家居。
+使用 DeckTech PRO，手机还可以通过 Home Assistant 和 Philips Hue 控制家居，并可在安装了免费 NDI® Runtime 的 Windows 电脑上把手机相机作为 NDI® 视频源发送到 OBS 及同一局域网中的其他程序（仅视频、无音频；需使用 Android 应用；Mac 和 iPhone 不可用），在 PRO 页面连接 vMix 后还可通过面板按键将 vMix 输入切到预览。NDI® is a registered trademark of Vizrt NDI AB. [ndi.video](https://ndi.video/)
 
-本指南适用于 DeckTech v0.1.1。
+本指南适用于 DeckTech v0.1.2。
 
 这个公开仓库只包含文档、社区支持和官方发布版本。DeckTech 是专有软件，源代码不会公开。
 
 责任方与许可方：Produtora MaxVision, São Paulo/Brasil.
 
-> 本文是英文文档的简体中文译文。DeckTech 目前的界面只有葡萄牙语（巴西）和英语，没有中文界面。在 Windows 上，主机窗口在当前版本中只有葡萄牙语；在 macOS 上，主机提供语言选择器（Português/English）；Android 应用和 PWA 在设备语言以“pt”开头时使用葡萄牙语，其他情况使用英语。因此，在中文设备上，除 Windows 主机窗口为葡萄牙语外，你看到的都是英文界面。本文中的按钮、标签页和菜单名称均按应用实际显示的文字书写。
+> **界面语言。** 本文是英文文档的简体中文译文。DeckTech 的界面有葡萄牙语（巴西）、英语和西班牙语，没有中文界面。在 Windows 上，主机窗口跟随系统显示语言（葡萄牙语、英语或西班牙语），应用内没有语言选择器；在 macOS 上，主机提供语言选择器（Português/English/Español）。手机面板（浏览器 PWA 和 Android 应用的 WebView）在设备语言以 `pt` 开头时使用葡萄牙语，以 `es` 开头时使用西班牙语，其他情况使用英语。Android APK 的原生消息（更新、配对、离线、EULA 接受界面）以系统有序语言列表中的第一个支持语言为准：例如列表中 en-US 在 es 之前时为英语，pt-BR 在 es 之前时为葡萄牙语（巴西），第一个支持的语言为 es-* 时为西班牙语，规则与公开 landing 相同。EULA 法律正文仍为葡萄牙语和英语。因此，在中文设备上，你看到的界面为英文（主机窗口同样遵循系统显示语言，通常为英文）。本文中的按钮、标签页和菜单名称均按应用实际显示的文字书写。
 
 ## 下载
 
@@ -46,27 +46,27 @@ Help me install and set up DeckTech. Respond in my language and ask before each 
 
 1. 下载并运行 `DeckTech-Setup.exe`。
 2. 当前的安装程序未经代码签名。如果出现 Microsoft Defender SmartScreen，请确认文件来自本仓库且 SHA-256 一致；只有在你接受风险时，才选择 **More info** 和 **Run anyway**。如果 Windows 使用其他语言，SmartScreen 会显示这些名称的译文。
-3. 首次启动时，DeckTech 会显示许可协议（EULA）：勾选同意复选框以启用 **Accept and start**，或选择 **Decline and quit** 关闭应用。拒绝的选择不会被记住：下次启动时会再次显示协议，应用会保持已安装状态，直到你在 **Settings > Apps** 中将其卸载。当系统语言为葡萄牙语时，按钮文字为葡萄牙语（**Aceitar e começar** / **Recusar e sair**）。
-4. DeckTech 需要 Windows 10 或 11（64 位，x64，版本号 10240 或更高）；安装程序会拒绝更早的版本和 32 位 Windows。在当前版本中，Windows 上的主机界面只有葡萄牙语：其 **Conectar**（Connect）标签页会显示本地地址和六位数的访问码——只有当电脑连接到局域网（Wi-Fi 或以太网）时才会显示地址，仅连接 VPN 不算。
+3. 首次启动时，DeckTech 会显示许可协议（EULA）：勾选同意复选框以启用 **Accept and start**，或选择 **Decline and quit** 关闭应用。拒绝的选择不会被记住：下次启动时会再次显示协议，应用会保持已安装状态，直到你在 **Settings > Apps** 中将其卸载。
+4. DeckTech 需要 Windows 10 或 11（64 位，x64，版本号 10240 或更高）；安装程序会拒绝更早的版本和 32 位 Windows。Windows 上的主机界面跟随系统显示语言（葡萄牙语、英语或西班牙语）：**Connect** 标签页会显示本地地址和六位数的访问码——只有当电脑连接到局域网（Wi-Fi 或以太网）时才会显示地址，仅连接 VPN 不算。
 
 ### macOS
 
 1. 下载 `DeckTech-macOS.dmg`，打开后将 DeckTech 拖到 **Applications**。
 2. 该应用使用 ad-hoc 签名，未经公证。按住 Control 键点按 **DeckTech**，选择 **Open** 并确认。如果 Gatekeeper 阻止运行，请先尝试打开一次，然后使用 **System Settings > Privacy & Security > Security > Open Anyway**。这些 macOS 名称会以你的系统语言显示。
 3. 首次启动时，请接受主窗口之前显示的许可协议（EULA）。
-4. 打开 **Connect** 标签页查看本地地址和访问码。与 Windows 不同，macOS 应用在同一标签页中提供语言选择器（Português/English），其文字会随你在此选择的语言而变化。
+4. 打开 **Connect** 标签页查看本地地址和访问码。与 Windows 不同，macOS 应用在同一标签页中提供语言选择器（Português/English/Español），其文字会随你在此选择的语言而变化。
 
 ### Android
 
 1. 从本仓库下载 `decktech.apk`，Android 提示时允许从浏览器安装。
 2. 首次启动时，接受应用中显示的许可协议（EULA）。
-3. 在 Windows 或 macOS 主机上，打开 **Connect > Android app**（在 Windows 上为 **Conectar > App Android**），用手机相机扫描二维码。此后，APK 只信任该电脑的 HTTPS 证书。电脑和手机必须位于同一局域网（LAN）或同一 Tailscale 网络中；指向其他位置的配对链接会因安全原因被拒绝（参见 [SUPPORT.zh-CN.md 中的 Troubleshooting](SUPPORT.zh-CN.md#故障排查)）。
-4. 当应用通过自动发现找到电脑时，会显示一个 16 位字符的安全码（`XXXX-XXXX-XXXX-XXXX`）。只有当它与主机 **Connect** 标签页上的 **Security code**（在 Windows 上为 **Código de segurança**）逐个字符完全一致时，才确认。
+3. 在 Windows 或 macOS 主机上，打开 **Connect > Android app**，用手机相机扫描二维码。此后，APK 只信任该电脑的 HTTPS 证书。电脑和手机必须位于同一局域网（LAN）或同一 Tailscale 网络中；指向其他位置的配对链接会因安全原因被拒绝（参见 [SUPPORT.zh-CN.md 中的 Troubleshooting](SUPPORT.zh-CN.md#故障排查)）。
+4. 当应用通过自动发现找到电脑时，会显示一个 16 位字符的安全码（`XXXX-XXXX-XXXX-XXXX`）。只有当它与主机 **Connect** 标签页上的 **Security code** 逐个字符完全一致时，才确认。
 5. 输入六位数的访问码。如果电脑的证书发生变化，应用会要求你再次确认。如果你在应用之外（通过相机、浏览器或其他应用）打开配对链接，DeckTech 会在连接前要求额外确认（唯一的例外是与应用已保存的连接完全相同的链接）；只有当你本人刚刚打开或扫描了该链接时才确认。
 
 ### iPhone、iPad 与浏览器
 
-1. 在主机上，打开 **Connect > Browser**（在 Windows 上为 **Conectar > Navegador**）。
+1. 在主机上，打开 **Connect > Browser**。
 2. 在 Safari 或其他浏览器中扫描或输入本地 HTTP 地址。
 3. 输入六位数的访问码。在 Safari 中，使用 **Share > Add to Home Screen** 安装 PWA。
 
@@ -109,7 +109,7 @@ sha256sum decktech.apk
 
 这些二进制文件免费提供，属于专有软件，并依据 EULA 授权。第三方许可继续适用于相应的组件。
 
-法律和安全类文档（EULA、隐私声明和安全政策）不提供翻译：以葡萄牙语和英语文本为准（[EULA.md](EULA.md)、[EULA.en.md](EULA.en.md)、[PRIVACY.md](PRIVACY.md)、[PRIVACY.pt-BR.md](PRIVACY.pt-BR.md)、[SECURITY.md](SECURITY.md)、[SECURITY.pt-BR.md](SECURITY.pt-BR.md)），其中 EULA 以葡萄牙语文本为准。
+EULA 和隐私声明不提供翻译：以葡萄牙语和英语文本为准（[EULA.md](EULA.md)、[EULA.en.md](EULA.en.md)、[PRIVACY.md](PRIVACY.md)、[PRIVACY.pt-BR.md](PRIVACY.pt-BR.md)），其中 EULA 以葡萄牙语文本为准。安全政策仅提供西班牙语译文（[SECURITY.es.md](SECURITY.es.md)）；以 [SECURITY.md](SECURITY.md) 和 [SECURITY.pt-BR.md](SECURITY.pt-BR.md) 的文本为准。
 
 ## 支持项目
 

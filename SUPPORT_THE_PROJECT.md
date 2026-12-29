@@ -11,7 +11,7 @@ documentation, and distribution. You do not need to pay to use its free features
 ### Voluntary contribution
 
 Make a one-time voluntary contribution at [Support DeckTech](https://decktech.com.br/apoie).
-You choose the amount and pay by card or Pix through Stripe. Do not use payment
+You choose the amount and pay by card through Stripe or, if you are in Brazil, by Pix. Do not use payment
 details posted by other people in Issues or Discussions, and do not publish
 payment receipts or personal data.
 
