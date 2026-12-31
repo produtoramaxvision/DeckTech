@@ -2,7 +2,7 @@
 
 # Manual do DeckTech
 
-Este manual corresponde ao DeckTech v0.1.2. Ele explica o que o DeckTech faz, como instalar e conectar o celular e o que cada toque, cada tecla e cada atalho faz. Se algo no seu aparelho for diferente do que está escrito aqui, fale com o [suporte](SUPPORT.pt-BR.md).
+Este manual corresponde ao DeckTech v0.1.3. Ele explica o que o DeckTech faz, como instalar e conectar o celular e o que cada toque, cada tecla e cada atalho faz. Se algo no seu aparelho for diferente do que está escrito aqui, fale com o [suporte](SUPPORT.pt-BR.md).
 
 No Windows, a janela do anfitrião segue o idioma de exibição do sistema (português, inglês ou espanhol); o painel do celular segue o idioma do celular.
 
@@ -11,7 +11,7 @@ No Windows, a janela do anfitrião segue o idioma de exibição do sistema (port
 O DeckTech deixa o seu celular comandar os apps do computador. Ele roda no computador (Windows ou macOS), mostra no celular um painel de teclas e age no computador quando você toca em uma tecla.
 
 - O painel tem 40 teclas, em 5 páginas de 8, em todos os planos.
-- Cada tecla abre um app, abre um site ou troca uma cena do OBS Studio. Com o DeckTech PRO, uma tecla também pode acionar um item da casa.
+- Cada tecla abre um app, abre um site ou troca uma cena do OBS Studio. Com o DeckTech PRO, uma tecla também pode acionar um item da casa, uma entrada do vMix, um Atalho da Apple ou a câmera do celular.
 - No Android, você usa o app. No iPhone, no iPad e em outros navegadores, você usa o painel web: não há app nativo para iPhone.
 - Os recursos grátis não pedem conta. Computador e celular conversam pela sua rede local.
 
@@ -128,8 +128,9 @@ A gaveta **OBS Commander** troca cenas, grava, transmite e fixa cenas no painel.
 
 1. No OBS, abra **Ferramentas › Configurações do servidor WebSocket**.
 2. Marque **Ativar servidor WebSocket** (porta 4455).
-3. Mantenha **Habilitar autenticação** marcado e clique em **Mostrar informações da conexão**.
-4. Copie a senha, abra a gaveta do OBS no painel, cole em **Senha do WebSocket do OBS** e toque em **Salvar e conectar**.
+3. Mantenha **Habilitar autenticação** marcado e clique em **Aplicar**. O OBS só salva a configuração assim.
+4. Clique em **Mostrar informações da conexão** e copie a senha.
+5. No celular, abra a gaveta do OBS no painel, cole em **Senha do WebSocket do OBS** e toque em **Salvar e conectar**.
 
 A senha fica só no computador; o celular não a recebe de volta. Mais detalhes, inclusive porta diferente de 4455, no [README](README.pt-BR.md#obs-studio).
 
@@ -140,7 +141,7 @@ O cartão **OBS** e a gaveta mostram o estado da conexão: **conectado**, **veri
 - Toque no cartão **OBS** em **Apps abertos** para abrir a gaveta. O ✕ no canto fecha a gaveta.
 - No alto, o cartão da cena no programa mostra o selo **PROGRAMA** (nada em andamento), **GRAVANDO** (durante a gravação) ou **AO VIVO** (só durante a transmissão).
 - **Modo de exibição**: **Lista**, **Colunas** ou **Abas**. Em **Abas**, as cenas ficam em **Cenas · n** e as fontes em **Fontes · n**.
-- Toque numa cena para colocá-la no programa.
+- Fora de uma transmissão ao vivo, toque numa cena para colocá-la no programa. Durante uma transmissão ao vivo, as cenas da lista que não estão no ar ficam travadas, como nas teclas de cena, e também enquanto o painel ainda não sabe se há transmissão. Um toque só explica como trocar (**Segure para trocar de cena** ou **Ao vivo: segure para trocar de cena**); para trocar, segure (Shift+Enter no teclado).
 - A estrela ao lado de cada cena fixa a cena como tecla do painel; tocar na estrela de novo tira a tecla. Os dois gestos oferecem **Desfazer**.
 - Em **Abas**, a estrela do alto (**Escolher cenas para o dock**) liga o modo de fixar: toque nas cenas que viram tecla e toque na estrela de novo para concluir.
 - **Gravar** e **Live** ligam e desligam a gravação e a transmissão na hora. Com a gravação ligada, o rótulo vira **Parar**; com a transmissão ligada, vira **Parar live**.
@@ -211,9 +212,11 @@ O estado do item aparece na tecla (por exemplo, **Ligado**, **Desligado**, **Abe
 | `cover` | Persiana | Alternar | Cobertura motorizada: persiana, porta ou portão. Pede para segurar |
 | `lock` | Fechadura | Trancar, Destrancar | Nunca alterna. Pede para segurar |
 | `media_player` | Mídia | Alternar | Reproduz ou pausa |
-| `climate` | Climatização | Abrir folha de climatização | O toque não liga nem desliga: abre a folha de setpoint. Ligar e desligar são modos HVAC na folha. |
+| `climate` | Climatização | Abrir folha de climatização | O toque não liga nem desliga: abre a folha de climatização. Ligar e desligar são modos escolhidos na folha. |
 
 Fechaduras e coberturas motorizadas exigem segurar a tecla para confirmar (veja o guia de gestos). As ações do Home Assistant para fechaduras e coberturas não podem ser acionadas pelo acesso remoto das ações expostas.
+
+A folha de climatização mostra a temperatura atual, a temperatura desejada com os botões **−** e **+**, os modos que o aparelho oferece, como **Desligado**, **Frio** e **Calor**, e o botão **Fechar**. Toques seguidos em **−** ou **+** viram um pedido só ao Home Assistant.
 
 A integração com Home Assistant e Mosquitto ainda não foi validada em hardware real.
 
@@ -315,7 +318,7 @@ Se algo falhar, a própria tela mostra o motivo. Exemplos:
 
 ### Alexa
 
-A conexão com a Alexa não está disponível nesta versão. O cartão **Conectar com a Alexa** mostra **Indisponível** e não oferece nada para conectar. Ela precisa do serviço online da MaxVision, da certificação da skill pela Amazon e de uma atualização futura do DeckTech; não há data prometida. A página [Usar com a Alexa](https://decktech.com.br/ajuda-alexa) descreve como a conexão vai funcionar.
+A conexão com a Alexa aguarda a certificação da Amazon e ainda não está aberta aos clientes; não há data prometida. Até lá, o cartão **Conectar com a Alexa** mostra **Em análise pela Amazon**; a opção **Avançado** serve só para o teste de certificação da Amazon. A página [Usar com a Alexa](https://decktech.com.br/ajuda-alexa) descreve como a conexão vai funcionar.
 
 ## Guia de gestos e ações
 
@@ -360,7 +363,7 @@ Com um computador **Mac**, toque num cartão para trazer o app à frente — o m
 
 | Gesto ou controle | O que faz | Condição |
 |---|---|---|
-| Tocar numa cena | Coloca a cena no programa | OBS conectado |
+| Tocar numa cena | Fora de uma transmissão ao vivo, coloca a cena no programa. Se estiver travada (ao vivo, ou enquanto o painel não sabe se há transmissão), um toque só mostra o aviso **Segure para trocar de cena** ou **Ao vivo: segure para trocar de cena**; segure para trocar | OBS conectado |
 | Estrela ao lado da cena | Fixa a cena como tecla do painel, ou tira a tecla | Em **Lista** e **Colunas**; oferece **Desfazer** |
 | Estrela do alto (**Escolher cenas para o dock**) | Liga e desliga o modo de fixar | Em **Abas** |
 | Tocar numa cena no modo de fixar | Fixa ou tira a tecla | Em **Abas**, com o modo ligado |
@@ -390,6 +393,8 @@ Com um computador **Mac**, toque num cartão para trazer o app à frente — o m
 | Gesto ou controle | O que faz | Condição |
 |---|---|---|
 | Tocar numa tecla PRO comum | Executa a ação (por exemplo, ligar ou apagar uma luz) | PRO ativo e lugar para o celular |
+| Tocar numa tecla de climatização | Abre a folha de climatização | Não liga nem desliga o aparelho |
+| Na folha: −, +, um modo ou **Fechar** | Muda a temperatura desejada, muda o modo ou fecha a folha | Folha de climatização aberta |
 | Segurar uma tecla PRO comum por cerca de 0,55 segundo | Abre o diálogo de remover | Teclas que não pedem confirmação |
 | Tocar numa tecla que pede confirmação | Mostra **Segure para confirmar** | Fechaduras e coberturas motorizadas |
 | Segurar essa tecla por quase um segundo | O anel da tecla se completa e a ação é executada | Soltar antes, ou mover o dedo, cancela |

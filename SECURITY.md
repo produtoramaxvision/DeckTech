@@ -8,7 +8,8 @@ Responsible party: Produtora MaxVision · São Paulo/Brasil.
 
 | Version | Supported |
 | --- | --- |
-| 0.1.2 | Yes |
+| 0.1.3 | Yes |
+| 0.1.2 | No |
 | 0.1.1 | No |
 | 0.1.0 | No |
 | < 0.1.0 | No |

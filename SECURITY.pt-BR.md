@@ -8,7 +8,8 @@ Responsável: Produtora MaxVision · São Paulo/Brasil.
 
 | Versão | Suportada |
 | --- | --- |
-| 0.1.2 | Sim |
+| 0.1.3 | Sim |
+| 0.1.2 | Não |
 | 0.1.1 | Não |
 | 0.1.0 | Não |
 | < 0.1.0 | Não |
