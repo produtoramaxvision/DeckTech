@@ -13,7 +13,7 @@
 DeckTech turns a Mac or Windows PC into the host for a remote app dock. It provides 40 buttons across 5 pages (8 buttons per page) to launch and switch apps on your computer. The application starts a local Node.js server and provides its interface to devices on the same network through the Android APK, an iPhone PWA, or a browser.
 With DeckTech PRO, your phone also controls your home through Home Assistant and Philips Hue, sends the phone camera as an NDI® video source to OBS and other programs on your LAN from a Windows computer with the free NDI® Runtime installed (video only, no audio; use the Android app; not available on Mac or iPhone), and switches vMix inputs to preview from deck keys after you connect vMix on the PRO page. NDI® is a registered trademark of Vizrt NDI AB. [ndi.video](https://ndi.video/)
 
-This guide covers DeckTech v0.1.3. The [DeckTech Manual](MANUAL.md) explains the panel, OBS, PRO and every gesture and action.
+This guide covers DeckTech v0.1.4. The [DeckTech Manual](MANUAL.md) explains the panel, OBS, PRO and every gesture and action.
 
 This public repository contains only documentation, community support, and official releases. DeckTech is proprietary software and its source code is not published.
 

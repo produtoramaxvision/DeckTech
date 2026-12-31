@@ -2,7 +2,7 @@ English | [Português (Brasil)](MANUAL.pt-BR.md)
 
 # DeckTech Manual
 
-This manual matches DeckTech v0.1.3. It explains what DeckTech does, how to install it and connect your phone, and what every tap, key and shortcut does. If something on your device differs from what is written here, tell us through the [support guide](SUPPORT.md).
+This manual matches DeckTech v0.1.4. It explains what DeckTech does, how to install it and connect your phone, and what every tap, key and shortcut does. If something on your device differs from what is written here, tell us through the [support guide](SUPPORT.md).
 
 On Windows, the host UI follows your display language (Portuguese, English, or Spanish); the phone panel follows the phone's language.
 

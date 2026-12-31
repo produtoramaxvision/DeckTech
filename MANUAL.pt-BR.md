@@ -2,7 +2,7 @@
 
 # Manual do DeckTech
 
-Este manual corresponde ao DeckTech v0.1.3. Ele explica o que o DeckTech faz, como instalar e conectar o celular e o que cada toque, cada tecla e cada atalho faz. Se algo no seu aparelho for diferente do que está escrito aqui, fale com o [suporte](SUPPORT.pt-BR.md).
+Este manual corresponde ao DeckTech v0.1.4. Ele explica o que o DeckTech faz, como instalar e conectar o celular e o que cada toque, cada tecla e cada atalho faz. Se algo no seu aparelho for diferente do que está escrito aqui, fale com o [suporte](SUPPORT.pt-BR.md).
 
 No Windows, a janela do anfitrião segue o idioma de exibição do sistema (português, inglês ou espanhol); o painel do celular segue o idioma do celular.
 
