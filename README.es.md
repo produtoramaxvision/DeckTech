@@ -13,7 +13,7 @@
 DeckTech convierte un Mac o un PC con Windows en el anfitrión de un dock remoto de aplicaciones. La aplicación inicia un servidor Node.js local y ofrece su interfaz a los dispositivos de la misma red mediante el APK de Android, una PWA en iPhone o un navegador.
 Con DeckTech PRO, el teléfono también controla la casa mediante Home Assistant y Philips Hue, envía la cámara del celular como fuente de video NDI® a OBS y otros programas en la red local desde un equipo Windows con el NDI® Runtime gratuito instalado (solo video, sin audio; use la app Android; no disponible en Mac ni iPhone) y envía entradas de vMix a la vista previa desde las teclas del panel después de conectar vMix en la página PRO. NDI® es una marca registrada de Vizrt NDI AB. [ndi.video](https://ndi.video/)
 
-Esta guía corresponde a DeckTech v0.1.2.
+Esta guía corresponde a DeckTech v0.1.3.
 
 Este repositorio público contiene únicamente documentación, soporte de la comunidad y versiones oficiales. DeckTech es software propietario y su código fuente no se publica.
 
@@ -78,8 +78,9 @@ El panel **OBS Commander** puede cambiar de escena, iniciar y detener la grabaci
 
 1. En OBS, abre **Tools › WebSocket Server Settings** (OBS muestra estos nombres en su propio idioma).
 2. Marca **Enable WebSocket server** y usa **Server Port: 4455**.
-3. Deja marcada **Enable Authentication** y haz clic en **Show Connect Info**.
-4. Copia la contraseña, pégala en el panel de OBS de DeckTech y toca **Guardar y conectar**.
+3. Mantén **Enable Authentication** marcado y haz clic en **Apply**. OBS solo guarda la configuración así.
+4. Haz clic en **Show Connect Info** y copia la contraseña.
+5. En el celular, pégala en el panel de OBS de DeckTech y toca **Guardar y conectar**.
 
 DeckTech también se conecta cuando la autenticación de OBS está desactivada, pero recomendamos dejarla activada. La contraseña guardada permanece solo en el equipo anfitrión, en `.obs-password`; nunca se devuelve al teléfono en las respuestas de la API ni en el flujo WebSocket. Si la introduces en el teléfono, se envía al anfitrión al guardarla; para esta configuración, da preferencia a Android con HTTPS. El archivo usa una ACL exclusiva del propietario en Windows y permisos `0600` en macOS; DeckTech vuelve a aplicar esta protección al iniciarse. Los fallos de ACL se registran, y un administrador puede recuperar el acceso al archivo.
 
@@ -107,7 +108,7 @@ sha256sum decktech.apk
 - [Avisos de terceros](THIRD_PARTY_NOTICES.md)
 - [Licencia de esta documentación](LICENSE)
 
-Los binarios son gratuitos, propietarios y se licencian bajo el EULA. Las licencias de terceros siguen aplicándose a sus respectivos componentes.
+Los binarios se descargan sin costo, son propietarios y se licencian bajo el EULA; las funciones PRO requieren una licencia de pago. Las licencias de terceros siguen aplicándose a sus respectivos componentes.
 
 El EULA en este repositorio no incluye versión en español: los textos de referencia son los redactados en portugués e inglés ([EULA.md](EULA.md), [EULA.en.md](EULA.en.md)), y en el EULA prevalece el texto en portugués. En decktech.com.br, el aviso de privacidad y los términos PRO también están en español; en este repositorio los textos de referencia del aviso de privacidad son [PRIVACY.md](PRIVACY.md) y [PRIVACY.pt-BR.md](PRIVACY.pt-BR.md). La política de seguridad tiene traducción al español en [SECURITY.es.md](SECURITY.es.md); los textos de referencia son los de [SECURITY.md](SECURITY.md) y [SECURITY.pt-BR.md](SECURITY.pt-BR.md).
 

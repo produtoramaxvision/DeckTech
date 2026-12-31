@@ -2,7 +2,7 @@ English | [Português (Brasil)](MANUAL.pt-BR.md)
 
 # DeckTech Manual
 
-This manual matches DeckTech v0.1.2. It explains what DeckTech does, how to install it and connect your phone, and what every tap, key and shortcut does. If something on your device differs from what is written here, tell us through the [support guide](SUPPORT.md).
+This manual matches DeckTech v0.1.3. It explains what DeckTech does, how to install it and connect your phone, and what every tap, key and shortcut does. If something on your device differs from what is written here, tell us through the [support guide](SUPPORT.md).
 
 On Windows, the host UI follows your display language (Portuguese, English, or Spanish); the phone panel follows the phone's language.
 
@@ -11,7 +11,7 @@ On Windows, the host UI follows your display language (Portuguese, English, or S
 DeckTech lets your phone drive the apps on your computer. It runs on the computer (Windows or macOS), shows a panel of keys on the phone, and acts on the computer when you tap a key.
 
 - The panel has 40 keys, in 5 pages of 8, on every plan.
-- Each key opens an app, opens a website or switches an OBS Studio scene. With DeckTech PRO, a key can also trigger a home item.
+- Each key opens an app, opens a website or switches an OBS Studio scene. With DeckTech PRO, a key can also trigger a home item, a vMix input, an Apple Shortcut or the phone camera.
 - On Android you use the app. On iPhone, iPad and other browsers you use the web panel: there is no native iPhone app.
 - The free features do not ask for an account. The computer and the phone talk over your local network.
 
@@ -128,8 +128,9 @@ The **OBS Commander** drawer switches scenes, records, streams and pins scenes t
 
 1. In OBS, open **Tools › WebSocket Server Settings**.
 2. Tick **Enable WebSocket server** (port 4455).
-3. Keep **Enable Authentication** ticked and click **Show Connect Info**.
-4. Copy the password, open the OBS drawer on the panel, paste it into **OBS WebSocket Password** and tap **Save and connect**.
+3. Keep **Enable Authentication** ticked and click **Apply**. OBS only saves the setting then.
+4. Click **Show Connect Info** and copy the password.
+5. On the phone, open the OBS drawer on the panel, paste it into **OBS WebSocket Password** and tap **Save and connect**.
 
 The password stays only on the computer; the phone never gets it back. More details, including a port other than 4455, are in the [README](README.md#obs-studio).
 
@@ -140,7 +141,7 @@ The **OBS** card and the drawer show the connection state: **connected**, **chec
 - Tap the **OBS** card in **Open apps** to open the drawer. The ✕ in the corner closes it.
 - At the top, the card of the scene in the program shows the badge **PROGRAM** (nothing running), **RECORDING** (while recording) or **LIVE** (only while streaming).
 - **View mode**: **List**, **Columns** or **Tabs**. In **Tabs**, scenes are under **Scenes · n** and sources under **Sources · n**.
-- Tap a scene to put it in the program.
+- Outside a live stream, tap a scene to put it in the program. During a live stream, scenes in the list that are not on air are locked like the scene keys, and also while the panel does not yet know whether there is a stream. A tap only explains how to switch (**Hold to switch scene** or **Live: hold to switch scene**); to switch, hold (Shift+Enter on a keyboard).
 - The star beside each scene pins the scene as a panel key; tapping the star again removes the key. Both actions offer **Undo**.
 - In **Tabs**, the star at the top (**Choose scenes for the dock**) turns pin mode on: tap the scenes that become keys, then tap the star again to finish.
 - **Record** and **Live** switch recording and streaming on and off right away. While recording, the label becomes **Stop**; while streaming, it becomes **Stop live**.
@@ -211,9 +212,11 @@ The item's state shows on the key (for example, **On**, **Off**, **Open**, **Loc
 | `cover` | Cover | Toggle | Motorized cover: blind, door or gate. Asks you to hold |
 | `lock` | Lock | Lock, Unlock | Never toggles. Asks you to hold |
 | `media_player` | Media | Toggle | Plays or pauses |
-| `climate` | Climate | Open the climate sheet | A tap does not turn on or off: it opens the setpoint sheet. On and off are HVAC modes in the sheet. |
+| `climate` | Climate | Open the climate sheet | A tap does not turn on or off: it opens the climate sheet. On and off are modes you choose in the sheet. |
 
 Locks and motorized covers require holding the key to confirm (see the gesture guide). Home Assistant actions for locks and covers cannot be triggered through the remote access of exposed actions.
+
+The climate sheet shows the current temperature, the target temperature with the **−** and **+** buttons, the modes the device offers, such as **Off**, **Cool** and **Heat**, and the **Close** button. Quick taps on **−** or **+** are sent as one request to Home Assistant.
 
 Home Assistant and Mosquitto integration has not yet been validated on real hardware.
 
@@ -315,7 +318,7 @@ If something fails, the screen states the reason. Examples:
 
 ### Alexa
 
-The Alexa connection is not available in this version. The **Connect with Alexa** card shows **Unavailable** and offers nothing to connect. It needs the MaxVision online service, Amazon's skill certification and a later DeckTech update; no date is promised. The page [Use it with Alexa](https://decktech.com.br/ajuda-alexa#en) describes how the connection will work.
+The Alexa connection is waiting for Amazon certification and is not open to customers yet; no date is promised. Until then, the **Connect with Alexa** card shows **Under review by Amazon**; the **Advanced** option is only for Amazon's certification test. The page [Use it with Alexa](https://decktech.com.br/ajuda-alexa#en) describes how the connection will work.
 
 ## Gesture and action guide
 
@@ -360,7 +363,7 @@ With a **Mac** computer, tap a card to bring that app to the front — the same 
 
 | Gesture or control | What it does | Condition |
 |---|---|---|
-| Tap a scene | Puts the scene in the program | OBS connected |
+| Tap a scene | Outside a live stream, puts the scene in the program. If it is locked (live, or while the panel does not know whether there is a stream), a tap only shows **Hold to switch scene** or **Live: hold to switch scene**; hold to switch | OBS connected |
 | Star beside the scene | Pins the scene as a panel key, or removes the key | In **List** and **Columns**; offers **Undo** |
 | Star at the top (**Choose scenes for the dock**) | Turns pin mode on and off | In **Tabs** |
 | Tap a scene in pin mode | Pins it or removes the key | In **Tabs**, with the mode on |
@@ -390,6 +393,8 @@ With a **Mac** computer, tap a card to bring that app to the front — the same 
 | Gesture or control | What it does | Condition |
 |---|---|---|
 | Tap an ordinary PRO key | Runs the action (for example, turns a light on or off) | PRO active and a place for the phone |
+| Tap a climate key | Opens the climate sheet | Does not turn the device on or off |
+| In the sheet: −, +, a mode or **Close** | Changes the target temperature, changes the mode or closes the sheet | Climate sheet open |
 | Tap a key that asks for confirmation | Shows **Hold to confirm** | Locks and motorized covers |
 | Hold that key for almost a second | The key's ring completes and the action runs | Releasing early, or moving the finger, cancels |
 | Enter or Space, held, on a focused key | Same as holding | Releasing early cancels |

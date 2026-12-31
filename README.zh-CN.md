@@ -13,7 +13,7 @@
 DeckTech 可以把 Mac 或 Windows 电脑变成远程应用 Dock 的主机。应用会启动一个本地 Node.js 服务器，并通过 Android APK、iPhone 上的 PWA 或浏览器，向同一网络中的设备提供界面。
 使用 DeckTech PRO，手机还可以通过 Home Assistant 和 Philips Hue 控制家居，并可在安装了免费 NDI® Runtime 的 Windows 电脑上把手机相机作为 NDI® 视频源发送到 OBS 及同一局域网中的其他程序（仅视频、无音频；需使用 Android 应用；Mac 和 iPhone 不可用），在 PRO 页面连接 vMix 后还可通过面板按键将 vMix 输入切到预览。NDI® is a registered trademark of Vizrt NDI AB. [ndi.video](https://ndi.video/)
 
-本指南适用于 DeckTech v0.1.2。
+本指南适用于 DeckTech v0.1.3。
 
 这个公开仓库只包含文档、社区支持和官方发布版本。DeckTech 是专有软件，源代码不会公开。
 
@@ -78,8 +78,9 @@ Help me install and set up DeckTech. Respond in my language and ask before each 
 
 1. 在 OBS 中，打开 **Tools › WebSocket Server Settings**（OBS 会以它自己的界面语言显示这些名称）。
 2. 勾选 **Enable WebSocket server**，并使用 **Server Port: 4455**。
-3. 保持勾选 **Enable Authentication**，然后点击 **Show Connect Info**。
-4. 复制密码，粘贴到 DeckTech 的 OBS 面板中，然后点按 **Save and connect**。
+3. 保持勾选 **Enable Authentication**，然后点击 **Apply**。OBS 只有在应用后才会保存该设置。
+4. 点击 **Show Connect Info** 并复制密码。
+5. 在手机上将其粘贴到 DeckTech 的 OBS 面板中，然后点按 **Save and connect**。
 
 即使 OBS 的身份验证已关闭，DeckTech 也能连接，但我们建议保持开启。保存的密码只存放在主机电脑上的 `.obs-password` 文件中；API 响应和 WebSocket 数据流绝不会把它返回给手机。如果你在手机上输入密码，它会在保存时发送到主机；进行此项设置时，建议使用带 HTTPS 的 Android。该文件在 Windows 上使用仅所有者可访问的 ACL，在 macOS 上使用 `0600` 权限；DeckTech 每次启动时都会重新应用这一保护。ACL 失败会被记录到日志，管理员可以重新获取该文件的访问权限。
 
@@ -107,7 +108,7 @@ sha256sum decktech.apk
 - [第三方声明](THIRD_PARTY_NOTICES.md)
 - [本文档的许可](LICENSE)
 
-这些二进制文件免费提供，属于专有软件，并依据 EULA 授权。第三方许可继续适用于相应的组件。
+这些二进制文件可免费下载，属于专有软件，并依据 EULA 授权；PRO 功能需要付费许可证。第三方许可继续适用于相应的组件。
 
 EULA 和隐私声明不提供翻译：以葡萄牙语和英语文本为准（[EULA.md](EULA.md)、[EULA.en.md](EULA.en.md)、[PRIVACY.md](PRIVACY.md)、[PRIVACY.pt-BR.md](PRIVACY.pt-BR.md)），其中 EULA 以葡萄牙语文本为准。安全政策仅提供西班牙语译文（[SECURITY.es.md](SECURITY.es.md)）；以 [SECURITY.md](SECURITY.md) 和 [SECURITY.pt-BR.md](SECURITY.pt-BR.md) 的文本为准。
 
