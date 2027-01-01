@@ -10,7 +10,8 @@ Responsable: Produtora MaxVision · São Paulo/Brasil.
 
 | Versión | Admitida |
 | --- | --- |
-| 0.1.3 | Sí |
+| 0.1.4 | Sí |
+| 0.1.3 | No |
 | 0.1.2 | No |
 | 0.1.1 | No |
 | 0.1.0 | No |

@@ -13,7 +13,7 @@
 DeckTech 可以把 Mac 或 Windows 电脑变成远程应用 Dock 的主机。应用会启动一个本地 Node.js 服务器，并通过 Android APK、iPhone 上的 PWA 或浏览器，向同一网络中的设备提供界面。
 使用 DeckTech PRO，手机还可以通过 Home Assistant 和 Philips Hue 控制家居，并可在安装了免费 NDI® Runtime 的 Windows 电脑上把手机相机作为 NDI® 视频源发送到 OBS 及同一局域网中的其他程序（仅视频、无音频；需使用 Android 应用；Mac 和 iPhone 不可用），在 PRO 页面连接 vMix 后还可通过面板按键将 vMix 输入切到预览。NDI® is a registered trademark of Vizrt NDI AB. [ndi.video](https://ndi.video/)
 
-本指南适用于 DeckTech v0.1.3。
+本指南适用于 DeckTech v0.1.4。
 
 这个公开仓库只包含文档、社区支持和官方发布版本。DeckTech 是专有软件，源代码不会公开。
 
